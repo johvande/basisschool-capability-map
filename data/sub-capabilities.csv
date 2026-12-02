@@ -1,0 +1,114 @@
+ID,Capability ID,Capability label,Sub-capability (verb + noun),"Definition (what, not how)",Trace to source map,Status
+C01-1,C01,School governance and strategy,Define the strategy,Develop a vision for the school and set the strategic choices and long-term goals that follow from it.,ST.1.4,0.1
+C01-2,C01,School governance and strategy,Take board decisions,Take the decisions that belong to the school board and oversee their execution.,ST.1.1,0.1
+C01-3,C01,School governance and strategy,Lead the school day to day,"Direct the daily working of the school and its staff: priorities, decisions of the day, follow-up.",ST.1.5,0.1
+C01-4,C01,School governance and strategy,Organise the school,"Set the structure of the school and the division of tasks, roles and responsibilities, and adapt it when strategy or policy changes.",ST.1.3; ST.2.2 (part),0.1
+C01-5,C01,School governance and strategy,Control risks and insure the school,"Identify the risks to the school, decide the measures, take out insurance and settle claims.",ST.1.2,0.1
+C01-6,C01,School governance and strategy,Inform staff,"Give staff the information they need about the school, its decisions and its plans.",BV.1.2,0.1
+C02-1,C02,School policy and planning,Set policies and protocols,"Draw up, adopt and revise the policies, protocols and rules of the school, including the intended ways of working.",ST.2.1; ST.5.3 (part),0.1
+C02-2,C02,School policy and planning,Draw up the school work plan and yearly plan,"Work the strategy out into the school work plan (schoolwerkplan), a multi-year plan and yearly goals and actions.",ST.2.4,0.1
+C02-3,C02,School policy and planning,Define the offer and profile,Decide and monitor which education and which additional offer the school provides and how it positions itself.,ST.2.3,0.1
+C02-4,C02,School policy and planning,Forecast pupil numbers and declare capacity,"Estimate how many pupils the school will have per class and school year, and declare the capacity per birth year and year group.",OS.3.1,0.1
+C03-1,C03,Quality development and change,Assure quality,"Evaluate against the Flemish quality framework whether the school meets its quality requirements, and decide and carry through improvements.",ST.5.1,0.1
+C03-2,C03,Quality development and change,Monitor results,"Measure and follow whether the results of the school are in line with its goals, and compile that information for internal use.",ST.5.2; ST.4.3,0.1
+C03-3,C03,Quality development and change,Audit ways of working,"Check that the school works by its agreed policies, protocols and ways of working, and feed deviations into improvement.",ST.5.3 (part),0.1
+C03-4,C03,Quality development and change,Innovate education,"Explore, pilot, introduce and anchor innovations in education.",ST.3.1,0.1
+C03-5,C03,Quality development and change,Deliver projects and change,"Prepare, plan and carry out projects and changes in a controlled way, from decision to anchoring.",ST.3.2,0.1
+C04-1,C04,Accountability and inspection,Retain the school's recognition,"Prepare and accompany inspections (doorlichting) and follow up their findings, so that the school keeps its recognition and funding.",ST.4.1,0.1
+C04-2,C04,Accountability and inspection,Report to the authorities and the board,"Account to the school board and the Flemish authorities and deliver the mandatory data and reports (pupil counts, annual accounts); subsidy reporting is C07-3.",ST.4.4,0.1
+C05-1,C05,Participation and voice,Convene the participation bodies,"Let parents, staff and the local community have their say and advise on school policy through the school council, parent council and pedagogical council.",ST.6.1,0.1
+C05-2,C05,Participation and voice,Involve pupils,"Let pupils have a say and take part in decisions on matters in the school, through the pupil council, pupil surveys and in class.",ST.6.2,0.1
+C05-3,C05,Participation and voice,Mobilise parent volunteers,"Engage parents as volunteers, through the parent association and class parents, for activities of the school community.",ST.6.3,0.1
+C06-1,C06,"Safety, wellbeing and complaints",Promote a safe school climate,"Prevent unsafety and bullying, keep an anti-bullying policy, and offer pupils and staff a confidential point of contact; the collective, preventive side of wellbeing.",ST.4.2,0.1
+C06-2,C06,"Safety, wellbeing and complaints",Uphold order and discipline,"Apply the rules of conduct and take measures, including sanctions, when a pupil breaks them.",OS.6,0.1
+C06-3,C06,"Safety, wellbeing and complaints",Care for health at school,"Watch over the health of pupils during school time: administer medication by agreement with the parents, and report and follow up infectious diseases.",OS.7,0.1
+C06-4,C06,"Safety, wellbeing and complaints",Give first aid and evacuate,"Be prepared for accidents and emergencies, give first aid and evacuate the building in an emergency.",BV.3.4,0.1
+C06-5,C06,"Safety, wellbeing and complaints",Resolve complaints,"Receive formal complaints about the school or its staff, investigate them by the complaints procedure and give a reasoned answer.",BV.8.3,0.1
+C06-6,C06,"Safety, wellbeing and complaints",Supervise arrival and departure,Watch over pupils at arrival and release them at departure only to the persons agreed with their parents.,BV.3.3 (part),0.1
+C07-1,C07,Funding and subsidies,Scan funding opportunities,"Follow which subsidies, calls and funds the school can draw on beyond its regular Flemish grants, and judge which are worth pursuing.",BV.4.8 (part),0.1
+C07-2,C07,Funding and subsidies,Apply for subsidies,"Prepare and submit subsidy files, including co-financing and partner agreements, to the VGC, AGION, the municipality and other funders.",new in this map,0.1
+C07-3,C07,Funding and subsidies,Report on awarded subsidies,"Account for the use of each awarded subsidy to its funder, in the form and on the dates the funder requires.",new in this map,0.1
+C07-4,C07,Funding and subsidies,Raise sponsorship and donations,"Raise additional funds from sponsors, donors and the parent association.",BV.4.8 (part),0.1
+C08-1,C08,Partnerships and networks,Agree partnerships,"Agree, maintain and evaluate cooperation with external partners, and take part in the school community (scholengemeenschap), LOP Brussel, network and Brede School meetings.",BV.2.2,0.1
+C08-2,C08,Partnerships and networks,Stay in contact with alumni and the community,"Keep contact with former pupils, former parents and the wider school community.",BV.2.3,0.1
+C10-1,C10,Pedagogical project and curriculum,Define the pedagogical project,Formulate and revise the pedagogical project that states the identity and educational vision of the school.,new in this map,0.1
+C10-2,C10,Pedagogical project and curriculum,Adopt and adapt the curriculum,"Adopt the curriculum (leerplan) of the umbrella organisation and adapt it to the school, within the attainment targets and development goals.",ON.2.4,0.1
+C10-3,C10,Pedagogical project and curriculum,Develop themes and learning lines,Develop and adapt themes and learning lines per year group so that the curriculum goals are covered in sequence.,ON.2.1,0.1
+C10-4,C10,Pedagogical project and curriculum,Choose teaching methods,Choose the teaching methods and learning materials the school uses.,ON.2.2,0.1
+C10-5,C10,Pedagogical project and curriculum,Review the curriculum fit,"Check that the school's curriculum, themes and methods still fit the attainment targets and the pupils; quality judgement stays with C03.",ON.2.3,0.1
+C11-1,C11,Teaching and learning (nursery and primary),Prepare lessons,"Turn the learning lines into lesson plans, materials and groupings for the coming period.",ON.3.1,0.1
+C11-2,C11,Teaching and learning (nursery and primary),Teach lessons,"Give lessons to the class with the chosen methods and materials, in the nursery classes and the six primary years.",ON.3.2,0.1
+C11-3,C11,Teaching and learning (nursery and primary),Differentiate instruction,Give pupils instruction and support at their own level during lessons.,ON.3.3,0.1
+C11-4,C11,Teaching and learning (nursery and primary),Teach Dutch as a second language,"Give pupils who speak another language at home extra Dutch language support in and around the class, and use their home languages as a resource.",new in this map,0.1
+C12-1,C12,"Assessment, reporting and certification",Follow pupil progress,"Follow, record and discuss the progress of each pupil and of the class in the pupil tracking system.",ON.3.4,0.1
+C12-2,C12,"Assessment, reporting and certification",Test pupils,"Prepare, administer and mark tests, including the pupil tracking tests and the Flemish tests, and record the results.",ON.4.1; ON.4.2; ON.4.3,0.1
+C12-3,C12,"Assessment, reporting and certification",Report learning results,Compile the results of a pupil over a period and report them to the pupil and the parents.,ON.4.4,0.1
+C12-4,C12,"Assessment, reporting and certification",Certify primary education,"Decide in the class council whether a pupil meets the conditions for the certificate of primary education, and issue the certificate or the statement.",OS.4.1; OS.4.2,0.1
+C12-5,C12,"Assessment, reporting and certification",Advise on secondary education,"Give each pupil and the parents advice on the next step to secondary education, with the input of the CLB.",new in this map,0.1
+C13-1,C13,Pupil care and guidance,Guide school careers,"Guide pupils and parents through the school career: transitions between classes, between schools and into secondary education.",ON.1.1,0.1
+C13-2,C13,Pupil care and guidance,Signal care needs,"Notice and record signs that a pupil needs more than the basic care in class, from observation, test results and parent contacts.",new in this map,0.1
+C13-3,C13,Pupil care and guidance,Counsel pupils,Support individual pupils with personal and social problems.,OS.1.1,0.1
+C13-4,C13,Pupil care and guidance,Determine and follow up care,"Determine, agree with the parents and follow up the care each pupil with a care need requires, along the care continuum, and report on care needs to the school leadership.",OS.1.2,0.1
+C13-5,C13,Pupil care and guidance,Liaise with the CLB and the learning support centre,"Consult the CLB, refer pupils, and request learning support from the learning support centre for pupils with specific educational needs.",OS.1.3,0.1
+C13-6,C13,Pupil care and guidance,Teach pupils at home,Provide education at home to pupils who cannot come to school because of long or chronic illness (tijdelijk onderwijs aan huis).,OS.1.4,0.1
+C13-7,C13,Pupil care and guidance,Enable therapy at school,Make it possible for pupils to receive therapy such as speech therapy at school by an external provider.,OS.1.5,0.1
+C14-1,C14,"Admission, enrolment and pupil administration",Inform prospective parents,"Give interested parents information about the school, its education and the registration procedure.",OS.2.1,0.1
+C14-2,C14,"Admission, enrolment and pupil administration",Register applications,"Record the request of parents to enrol their child, including siblings, through the central registration procedure of LOP Brussel.",OS.2.2; OS.2.5 (part),0.1
+C14-3,C14,"Admission, enrolment and pupil administration",Assign places,"Offer places to registered pupils in the order of the central ranking, within the declared capacity, and keep the waiting list.",OS.2.3,0.1
+C14-4,C14,"Admission, enrolment and pupil administration",Complete enrolments,"Complete the enrolment of a pupil who has a place, including the parents' agreement with the pedagogical project and the school regulations.",OS.2.4,0.1
+C14-5,C14,"Admission, enrolment and pupil administration",Administer pupil records,"Record, update and keep available the data of pupils and their parents, including contact data, consent, language and siblings, for the whole school career.",BV.6.3; OS.2.5 (part),0.1
+C14-6,C14,"Admission, enrolment and pupil administration",Withdraw pupils and transfer files,Process the departure of a pupil and transfer the file to the new school.,OS.2.6,0.1
+C14-7,C14,"Admission, enrolment and pupil administration",Record attendance and compulsory schooling,"Record pupil presence and absence, follow up compulsory schooling and pass attendance data to the authorities.",OS.3.7,0.1
+C15-1,C15,Class organisation and timetabling,Compose the classes,Divide pupils into classes for the school year.,OS.3.2,0.1
+C15-2,C15,Class organisation and timetabling,Allocate staff to classes,"Use the staffing allocation to decide which staff members take which class and task, and arrange replacement at absence.",OS.3.3,0.1
+C15-3,C15,Class organisation and timetabling,Build the timetable,"Draw up and adapt the timetable: teachers, rooms and lessons at fixed moments.",OS.3.4,0.1
+C15-4,C15,Class organisation and timetabling,Set the school calendar,"Fix the school-free days, pedagogical study days and yearly activities within the Flemish calendar rules.",OS.3.5,0.1
+C16-1,C16,Parent partnership and communication,Hold parent meetings,Discuss the development of the pupil with the parents in individual meetings and inform them at collective information moments.,ON.1.2,0.1
+C16-2,C16,Parent partnership and communication,Inform parents,"Keep parents informed about daily school life, the education, the calendar and the activities, through the channels the school uses.",BV.1.1,0.1
+C16-3,C16,Parent partnership and communication,Answer parent questions,"Receive, assign and answer everyday questions and reports from parents.",BV.2.1,0.1
+C16-4,C16,Parent partnership and communication,Engage parents in learning,Involve parents in the learning of their child through the engagement declaration and reading and homework agreements.,new in this map,0.1
+C16-5,C16,Parent partnership and communication,Survey parents,"Ask parents regularly about their satisfaction and needs, and feed the findings into quality development.",new in this map,0.1
+C17-1,C17,Out-of-school care (opvang),Supervise the midday break,"Look after and supervise pupils during the midday break, including meals where the school offers them.",OS.5.1,0.1
+C17-2,C17,Out-of-school care (opvang),Supervise before- and after-school care,"Look after pupils before lessons, after lessons and on school-free days, or arrange that care with a provider.",OS.5.2,0.1
+C17-3,C17,Out-of-school care (opvang),Register care use,"Record which pupil uses the care and when, as the basis for billing and tax certificates.",OS.5.3,0.1
+C17-4,C17,Out-of-school care (opvang),Roster care staff,Plan which staff members supervise which care moments.,new in this map,0.1
+C18-1,C18,After-school activities,Compose the activity programme,"Compose and announce an offer of after-school activities per term, with own staff or with providers.",OS.5.4 (part),0.1
+C18-2,C18,After-school activities,Register participants,"Take registrations for activities, within the capacity per activity, and confirm participation.",OS.5.4 (part),0.1
+C19-1,C19,"School life, library and events","Organise trips, swimming and events","Prepare, supervise and follow up day trips, multi-day trips, school swimming, celebrations and events.",OS.3.6,0.1
+C19-2,C19,"School life, library and events",Lend books,Make books available in the school library and lend them to pupils.,OS.8,0.1
+C30-1,C30,Staff and professional development,Determine the staffing allocation,"Determine how many staff positions and teaching hours the school has, from the Flemish allocation and its own funds.",BV.5.1,0.1
+C30-2,C30,Staff and professional development,Recruit and select staff,"Define vacancies, attract candidates and choose staff within the appointment rules.",BV.5.2,0.1
+C30-3,C30,Staff and professional development,Administer staff records,"Record and maintain the data, appointments and files of staff members.",BV.5.3,0.1
+C30-4,C30,Staff and professional development,Submit pay data,"Submit appointments, absences and allowances to AGODI so that subsidised staff are paid, and pay what the school pays itself.",BV.5.4,0.1
+C30-5,C30,Staff and professional development,Administer sickness and leave,"Register and follow up sickness, leave and replacement entitlements of staff members.",BV.5.5,0.1
+C30-6,C30,Staff and professional development,Appraise and develop staff,"Observe lessons, discuss and assess the functioning and development of staff members, and agree development goals.",BV.5.6; ON.3.5,0.1
+C30-7,C30,Staff and professional development,Train staff,Develop the knowledge and skills of staff members through in-service training and coaching.,BV.5.7,0.1
+C31-1,C31,Finance and administration,Set the budget,Determine how much money is available and how it is allocated to the expenses.,BV.4.1,0.1
+C31-2,C31,Finance and administration,Record transactions and close the accounts,Record all financial transactions and draw up the annual accounts.,BV.4.2,0.1
+C31-3,C31,Finance and administration,Bill parents and third parties,"Invoice parents for care, school costs and other contributions within the maximum invoice, deliver the related certificates, and invoice third parties for rentals.",BV.4.3,0.1
+C31-4,C31,Finance and administration,Follow up parent payments,Follow up outstanding amounts with parents and agree payment plans where needed.,BV.4.4,0.1
+C31-5,C31,Finance and administration,Process supplier invoices,Check incoming invoices against orders and deliveries and approve them for payment.,BV.4.5,0.1
+C31-6,C31,Finance and administration,Pay suppliers,Pay obligations to suppliers and other creditors on time.,BV.4.6,0.1
+C31-7,C31,Finance and administration,Register assets,"Keep an inventory of furniture, equipment and devices of the school and their value.",BV.4.7,0.1
+C32-1,C32,Building and facilities,Maintain and renovate the building,"Acquire, fit out, maintain and renovate the school building, including fire safety, the prevention plan and energy.",BV.3.1,0.1
+C32-2,C32,Building and facilities,Clean the premises,"Keep the school building, its rooms and the playground clean and hygienic.",BV.3.2,0.1
+C32-3,C32,Building and facilities,Control access,"Decide who may enter the school grounds and building and when, and enforce it with keys, badges and reception.",BV.3.3 (part),0.1
+C32-4,C32,Building and facilities,Sort waste and care for the environment,Sort and remove waste and organise environmental care at school.,BV.3.6,0.1
+C32-5,C32,Building and facilities,Let out rooms,"Make rooms, hall and playground available to third parties outside school hours.",new in this map,0.1
+C33-1,C33,"Information, ICT and privacy",Set the information policy,"Decide and monitor how the school uses information and ICT, and which changes to its information systems this needs.",ST.2.5; ST.2.2 (part),0.1
+C33-2,C33,"Information, ICT and privacy",Operate school applications,"Configure, adapt and keep the applications of the school working: pupil administration, pupil tracking, parent communication, billing, website.",BV.6.1,0.1
+C33-3,C33,"Information, ICT and privacy",Operate devices and network,Keep the devices and the network of the school in working order.,BV.6.2,0.1
+C33-4,C33,"Information, ICT and privacy",Protect information and privacy,"Protect information against loss and misuse, manage accounts and access rights, and process personal data by the privacy rules.",BV.6.4,0.1
+C33-5,C33,"Information, ICT and privacy",Register and archive documents,Register incoming and outgoing documents and keep documents for the retention periods.,BV.6.5,0.1
+C34-1,C34,Purchasing,Tender and choose suppliers,"Request quotes or issue a tender, and choose suppliers within the procurement rules that apply to the school board.",BV.7.1,0.1
+C34-2,C34,Purchasing,Order goods and services,Place orders with chosen suppliers and check deliveries.,BV.7.2,0.1
+C34-3,C34,Purchasing,Contract suppliers,Conclude and monitor contracts with suppliers of goods and services; contracts with partners and providers of activities are C35-4.,BV.7.3,0.1
+C34-4,C34,Purchasing,Issue school materials,"Receive, manage and issue school and learning materials to classes and pupils.",BV.3.5,0.1
+C35-1,C35,Legal and compliance,Draw up the school regulations,"Draw up and revise the school regulations (schoolreglement) on the model of the umbrella organisation, and have them adopted by the school board after consultation in the school council.",new in this map,0.1
+C35-2,C35,Legal and compliance,Monitor compliance,Keep track of which laws and regulations apply to the school and check that the school works by them.,BV.8.1,0.1
+C35-3,C35,Legal and compliance,Obtain legal advice,Obtain advice from the umbrella organisation or a lawyer on legal questions of the school.,BV.8.2,0.1
+C35-4,C35,Legal and compliance,Conclude contracts,"Conclude and keep the non-supplier contracts of the school: partners, providers of activities and therapy, renters of rooms.",new in this map,0.1
+C35-5,C35,Legal and compliance,Decide appeals,"Re-examine a contested decision (refusal to enrol, sanction, certificate) through the appeal procedure and give a reasoned outcome.",BV.8.4,0.1
+C36-1,C36,External communication and reputation,Safeguard the image and house style,Determine and safeguard the image and house style of the school and publish visual material.,BV.1.3,0.1
+C36-2,C36,External communication and reputation,Communicate externally,"Present the school through the website, social media and the press.",new in this map,0.1
+C36-3,C36,External communication and reputation,Promote the school,Make the school visible to prospective families through campaigns and the Dutch-language network of Brussels; the open day itself is C14-1.,new in this map,0.1

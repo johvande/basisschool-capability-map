@@ -1,0 +1,28 @@
+ID,Service proposition,Business service,What the family or third party receives,Beneficiary,Cost to the beneficiary,Core capability,Status
+ED-01,1. Dutch-language primary education,Nursery education (kleuteronderwijs),"Education and development for children from 2,5 to about 6, following the Flemish development goals.",Child,Free,C11,0.1
+ED-02,1. Dutch-language primary education,"Primary education, years 1 to 6 (lager onderwijs)",Education following the Flemish attainment targets and the curriculum of the umbrella organisation.,Child,Free,C11,0.1
+ED-03,1. Dutch-language primary education,Registration and enrolment,"A place in the school, obtained through the central LOP Brussel registration and enrolment at the school.",Parents,Free,C14,0.1
+ED-04,1. Dutch-language primary education,Transfer from or to another school,"A supported school change, with handover of the pupil file.",Parents,Free,C14,0.1
+ED-05,1. Dutch-language primary education,Dutch language support,"Extra support for pupils who speak another language at home, in and around the classroom.",Child,Free,C11,0.1
+ED-06,1. Dutch-language primary education,Pupil care and support (zorg),"Support along the care continuum, from basic care in class to an individual trajectory, with the CLB and the learning support centre.",Child,Free,C13,0.1
+ED-07,1. Dutch-language primary education,Progress reports and certificate,Report cards during the year and the certificate of primary education (getuigschrift basisonderwijs) at the end.,Child,Free,C12,0.1
+ED-08,1. Dutch-language primary education,Advice and transition to secondary education,Advice on the next step and support in the Brussels secondary registration.,Parents,Free,C12,0.1
+ED-09,1. Dutch-language primary education,"Trips, swimming and activities during school time","Day trips, school swimming (one school year free in primary), cultural and sports activities as part of the programme.",Child,Within the sharp maximum invoice,C19,0.1
+ED-10,1. Dutch-language primary education,School library,Books to read and borrow at school.,Child,Free,C19,0.1
+ED-11,1. Dutch-language primary education,Learning materials,"Books, materials and devices needed for lessons, provided by the school.",Child,Free,C34,0.1
+ED-12,1. Dutch-language primary education,Multi-day trips (meerdaagse uitstappen),"Residential trips such as sea, forest or farm classes in the primary years; free if offered in the nursery classes.",Child,Within the less sharp maximum invoice,C19,0.1
+FS-01,2. Family services beyond lessons,Morning care (voorschoolse opvang),Supervised care before lessons start.,Child,Paid,C17,0.1
+FS-02,2. Family services beyond lessons,Midday care and lunch supervision,"Supervised midday break, with meals where the school offers them.",Child,Paid,C17,0.1
+FS-03,2. Family services beyond lessons,After-school care (naschoolse opvang),Supervised care after lessons until the parents collect the child.,Child,Paid,C17,0.1
+FS-04,2. Family services beyond lessons,Care on school-free days and in holidays,"Care on pedagogical study days and in holiday periods, by the school or through an out-of-school care provider (formerly IBO).",Child,Paid,C17,0.1
+FS-05,2. Family services beyond lessons,After-school activities,"Sport, music, language, academy and other activities after school hours.",Child,Paid,C18,0.1
+FS-06,2. Family services beyond lessons,External therapy on school premises,"Speech therapy or other therapy by an external provider at school, paid to the provider, with the parents' consent.",Child,Paid,C13,0.1
+SP-01,3. Use of school space by third parties,Room rental,"Use of rooms (and, where present, the sports hall or playground) outside school hours by associations and organisations.",Third party,Paid,C32,0.1
+SP-02,3. Use of school space by third parties,Hosting Brede School and community activities,Use of the premises for neighbourhood and Dutch-language community activities.,Third party,By agreement,C32,0.1
+SF-01,Shared: school-family relationship,Information for prospective parents,"Open days, visits, website and answers to questions before registration.",Parents,Free,C14,0.1
+SF-02,Shared: school-family relationship,Parent communication,"News, calendar and messages through the parent app, newsletter and website.",Parents,Free,C16,0.1
+SF-03,Shared: school-family relationship,Parent-teacher contacts and information evenings,Individual contacts about the child and collective information moments.,Parents,Free,C16,0.1
+SF-04,Shared: school-family relationship,Parent participation and volunteering,"A seat in the school council or parent council, class-parent roles and help at activities.",Parents,Free,C05,0.1
+SF-05,Shared: school-family relationship,Billing and payment of contributions and services,"Clear invoices for contributions, care and activities, and the tax certificate for childcare costs.",Parents,Not applicable,C31,0.1
+SF-06,Shared: school-family relationship,"Questions, complaints and incidents","A known route for questions, complaints and incident follow-up.",Parents,Free,C06,0.1
+SF-07,Shared: school-family relationship,Community events and celebrations,"School feast, celebrations and events organised with the parent association; entry usually free, consumptions paid.",Parents,By agreement,C19,0.1

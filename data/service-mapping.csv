@@ -1,0 +1,77 @@
+Service ID,Business service,Capability ID,Capability label,Link,Why this capability is needed
+ED-01,Nursery education (kleuteronderwijs),C11,Teaching and learning (nursery and primary),Core,Delivers the daily nursery education
+ED-01,Nursery education (kleuteronderwijs),C10,Pedagogical project and curriculum,Supporting,Sets what and how is taught
+ED-01,Nursery education (kleuteronderwijs),C15,Class organisation and timetabling,Supporting,Forms the groups and allocates teachers
+ED-02,"Primary education, years 1 to 6 (lager onderwijs)",C11,Teaching and learning (nursery and primary),Core,Delivers the daily primary education
+ED-02,"Primary education, years 1 to 6 (lager onderwijs)",C10,Pedagogical project and curriculum,Supporting,Sets the curriculum
+ED-02,"Primary education, years 1 to 6 (lager onderwijs)",C15,Class organisation and timetabling,Supporting,"Groups, teachers and timetable"
+ED-02,"Primary education, years 1 to 6 (lager onderwijs)",C12,"Assessment, reporting and certification",Supporting,Measures progress
+ED-03,Registration and enrolment,C14,"Admission, enrolment and pupil administration",Core,Runs registration and enrolment
+ED-03,Registration and enrolment,C02,School policy and planning,Supporting,Declares the capacity
+ED-03,Registration and enrolment,C33,"Information, ICT and privacy",Supporting,Pupil administration system
+ED-04,Transfer from or to another school,C14,"Admission, enrolment and pupil administration",Core,Enrols or signs off the pupil
+ED-04,Transfer from or to another school,C13,Pupil care and guidance,Supporting,Hands over the care file
+ED-04,Transfer from or to another school,C12,"Assessment, reporting and certification",Supporting,Provides the assessment record
+ED-05,Dutch language support,C11,Teaching and learning (nursery and primary),Core,Delivers the language support in class
+ED-05,Dutch language support,C13,Pupil care and guidance,Supporting,Detects the need for support
+ED-05,Dutch language support,C02,School policy and planning,Supporting,Language policy in the school work plan (C02-2)
+ED-06,Pupil care and support (zorg),C13,Pupil care and guidance,Core,Detects and provides the support
+ED-06,Pupil care and support (zorg),C08,Partnerships and networks,Supporting,Agreements with the CLB and learning support centre
+ED-06,Pupil care and support (zorg),C33,"Information, ICT and privacy",Supporting,Pupil tracking system and data protection
+ED-07,Progress reports and certificate,C12,"Assessment, reporting and certification",Core,"Assesses, reports and certifies"
+ED-07,Progress reports and certificate,C16,Parent partnership and communication,Supporting,Explains the results to parents
+ED-08,Advice and transition to secondary education,C12,"Assessment, reporting and certification",Core,Formulates the advice
+ED-08,Advice and transition to secondary education,C13,Pupil care and guidance,Supporting,Guides the transition and the Brussels secondary registration (C13-1)
+ED-08,Advice and transition to secondary education,C16,Parent partnership and communication,Supporting,Informs parents about the secondary procedure
+ED-09,"Trips, swimming and activities during school time",C19,"School life, library and events",Core,"Organises trips, swimming and activities"
+ED-09,"Trips, swimming and activities during school time",C31,Finance and administration,Supporting,Bills within the maximum invoice
+ED-09,"Trips, swimming and activities during school time",C06,"Safety, wellbeing and complaints",Supporting,Safety and first aid on trips
+ED-10,School library,C19,"School life, library and events",Core,Runs the library
+ED-10,School library,C34,Purchasing,Supporting,Buys the books
+ED-11,Learning materials,C34,Purchasing,Core,Buys the materials
+ED-11,Learning materials,C10,Pedagogical project and curriculum,Supporting,Chooses the materials
+ED-11,Learning materials,C31,Finance and administration,Supporting,Funds them from the operating grant
+ED-12,Multi-day trips (meerdaagse uitstappen),C19,"School life, library and events",Core,Organises the trip
+ED-12,Multi-day trips (meerdaagse uitstappen),C31,Finance and administration,Supporting,Bills within the less sharp maximum invoice
+ED-12,Multi-day trips (meerdaagse uitstappen),C06,"Safety, wellbeing and complaints",Supporting,"Safety, medication and first aid"
+FS-01,Morning care (voorschoolse opvang),C17,Out-of-school care (opvang),Core,Provides the care
+FS-01,Morning care (voorschoolse opvang),C32,Building and facilities,Supporting,Rooms for the care
+FS-01,Morning care (voorschoolse opvang),C31,Finance and administration,Supporting,Bills the care
+FS-02,Midday care and lunch supervision,C17,Out-of-school care (opvang),Core,Provides the supervision
+FS-02,Midday care and lunch supervision,C32,Building and facilities,Supporting,Refectory and playground
+FS-02,Midday care and lunch supervision,C34,Purchasing,Supporting,Buys meals where offered
+FS-03,After-school care (naschoolse opvang),C17,Out-of-school care (opvang),Core,Provides the care
+FS-03,After-school care (naschoolse opvang),C31,Finance and administration,Supporting,Bills the care and issues the tax certificate
+FS-04,Care on school-free days and in holidays,C17,Out-of-school care (opvang),Core,Provides or arranges the care
+FS-04,Care on school-free days and in holidays,C08,Partnerships and networks,Supporting,Agreement with the out-of-school care provider or municipality
+FS-05,After-school activities,C18,After-school activities,Core,Offers the programme
+FS-05,After-school activities,C35,Legal and compliance,Supporting,Provider contracts (C35-4)
+FS-05,After-school activities,C32,Building and facilities,Supporting,"Rooms and, where present, the sports hall"
+FS-06,External therapy on school premises,C13,Pupil care and guidance,Core,Fits therapy into the care trajectory
+FS-06,External therapy on school premises,C32,Building and facilities,Supporting,Makes a room available
+FS-06,External therapy on school premises,C35,Legal and compliance,Supporting,Agreement with the provider
+SP-01,Room rental,C32,Building and facilities,Core,Makes the premises available (C32-5)
+SP-01,Room rental,C31,Finance and administration,Supporting,Invoices the rental (C31-3)
+SP-01,Room rental,C35,Legal and compliance,Supporting,Rental agreement (C35-4)
+SP-02,Hosting Brede School and community activities,C32,Building and facilities,Core,Makes the premises available (C32-5)
+SP-02,Hosting Brede School and community activities,C08,Partnerships and networks,Supporting,Brede School partnership (C08-1)
+SP-02,Hosting Brede School and community activities,C19,"School life, library and events",Supporting,Links to school life
+SF-01,Information for prospective parents,C14,"Admission, enrolment and pupil administration",Core,Informs prospective parents
+SF-01,Information for prospective parents,C36,External communication and reputation,Supporting,Website and open-day messaging
+SF-02,Parent communication,C16,Parent partnership and communication,Core,Runs the parent communication
+SF-02,Parent communication,C33,"Information, ICT and privacy",Supporting,Parent app and consent
+SF-03,Parent-teacher contacts and information evenings,C16,Parent partnership and communication,Core,Organises the contacts
+SF-03,Parent-teacher contacts and information evenings,C12,"Assessment, reporting and certification",Supporting,Progress to discuss
+SF-03,Parent-teacher contacts and information evenings,C13,Pupil care and guidance,Supporting,Care to discuss
+SF-04,Parent participation and volunteering,C05,Participation and voice,Core,"Runs the participation bodies and volunteering (C05-1, C05-3)"
+SF-04,Parent participation and volunteering,C19,"School life, library and events",Supporting,Volunteering at events
+SF-05,Billing and payment of contributions and services,C31,Finance and administration,Core,Bills and collects
+SF-05,Billing and payment of contributions and services,C17,Out-of-school care (opvang),Supporting,Attendance data for care
+SF-05,Billing and payment of contributions and services,C18,After-school activities,Supporting,Registrations for activities
+SF-05,Billing and payment of contributions and services,C33,"Information, ICT and privacy",Supporting,Billing system
+SF-06,"Questions, complaints and incidents",C06,"Safety, wellbeing and complaints",Core,Handles complaints and incidents
+SF-06,"Questions, complaints and incidents",C16,Parent partnership and communication,Supporting,First-line contact with parents
+SF-06,"Questions, complaints and incidents",C35,Legal and compliance,Supporting,Appeal procedures in the school regulations
+SF-07,Community events and celebrations,C19,"School life, library and events",Core,Organises the events
+SF-07,Community events and celebrations,C05,Participation and voice,Supporting,Parent association involvement
+SF-07,Community events and celebrations,C16,Parent partnership and communication,Supporting,Invites and informs parents

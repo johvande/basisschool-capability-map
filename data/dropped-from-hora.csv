@@ -1,0 +1,7 @@
+ID,HORA 1.0 function(s),HORA domain,Why dropped
+X01,"Onderzoeksontwikkeling, Onderzoeksopzet, Onderzoeksuitvoering, Onderzoekspublicatie",Onderzoek,A primary school does not run research.
+X02,"Onderzoeksadministratie, Onderzoeksassistentie",Onderzoeksondersteuning,Follows from X01.
+X03,Kennisuitnutting,Valorisatie,No knowledge valorisation in a primary school.
+X04,Informatielevering,Informatieontsluiting,No publication of own research output. Informatiedoorlevering is kept as the school library (C19).
+X05,"Stage en afstudeermatching, Stage en afstudeerbegeleiding (parts of Deelnemerbegeleiding)",Onderwijs,No internships or graduation projects.
+X06,Accreditatie (part of Verantwoording),Sturing,Replaced by the Flemish education inspectorate (C04).

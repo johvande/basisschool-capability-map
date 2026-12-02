@@ -1,0 +1,66 @@
+Term,Definition,Origin
+Capability,The ability of an organisation to execute a set of activities successfully.,Reference definition (this map)
+Business function,"Unit of the target-operating-model analysis within a capability: the processes, the information they own, the craftsmanship and the supporting ICT. Not a sub-capability; the numbers of the two do not correspond.",Reference definition (this map)
+Sub-capability,"A narrower ability within a capability (level 3 of the map); the structure of the map, not the TOM analysis.",Reference definition (this map)
+Operating unit,"Organisational unit that delivers services to the market or to other units, with its own responsibility and autonomy.",Reference definition (this map)
+Value chain,"The capabilities an operating unit uses to fulfil its service proposition, in a steer, operate and support layer.",Reference definition (this map)
+Target operating model (TOM),The required level of process standardisation and data integration for a business function.,"Adapted from Ross, Weill and Robertson (2006), who define the operating model at enterprise level"
+Context dimension,"The dimension along which a target operating model is chosen, such as country, product type or customer type.",Reference definition (this map)
+Standardisation,Running a process the same way in each context.,"Ross, Weill and Robertson (2006)"
+Integration,Contexts depending on each other's data.,"Ross, Weill and Robertson (2006)"
+Unification,"High standardisation, high integration.","Ross, Weill and Robertson (2006)"
+Replication,"High standardisation, low integration.","Ross, Weill and Robertson (2006)"
+Coordination,"Low standardisation, high integration.","Ross, Weill and Robertson (2006)"
+Diversification,"Low standardisation, low integration.","Ross, Weill and Robertson (2006)"
+HORA,Hoger Onderwijs Referentie Architectuur: Dutch reference architecture for higher education (SURF). Version 1.0 of 2013 has 32 business functions.,SURF
+FORA,Funderend Onderwijs Referentie Architectuur: Dutch reference architecture for primary and secondary schools (Kennisnet).,Kennisnet
+EDGY,Open enterprise design language of the Intersection Group; source of the capability modelling guidelines used here.,Intersection Group
+Primary school (basisschool),"A school with nursery classes and the six primary years, as organised under Flemish education regulation; the school type this map describes. A lagere school without nursery classes is a separate, autonomous type.",Flemish education
+Nursery classes (kleuteronderwijs),"Classes for children from 2,5 to about 6, before primary.",Flemish education
+Primary (lager),"The six years of primary education, from about 6 to 12.",Flemish education
+School board (schoolbestuur),"The legal entity responsible for one or more schools: a non-profit association (VZW), a municipality or province, or the Flemish Community (GO!).",Flemish education
+Umbrella organisation (onderwijskoepel),"Network a school board belongs to; provides a curriculum, pedagogical guidance, model regulations and legal support.",Flemish education
+Attainment targets (eindtermen),Minimum goals set by the Flemish Community for primary; development goals (ontwikkelingsdoelen) apply to nursery classes.,Flemish education
+Curriculum (leerplan),Elaboration of the attainment targets by an umbrella organisation; the school chooses the curriculum it follows.,Flemish education
+School regulations (schoolreglement),"Document every school must issue with its rules, rights and obligations; parents sign for agreement at enrolment.",Flemish education
+School work plan (schoolwerkplan),"Document in which the school describes its pedagogical project, organisation and policies.",Flemish education
+Opvang,"Care for children outside lesson hours: before school, at midday and after school.",Flemish education
+Care continuum (zorgcontinuum),"Phased approach to pupil support in four phases: broad basic care (brede basiszorg), increased care (verhoogde zorg), extended care (uitbreiding van zorg) and an individually adapted curriculum (IAC).",Flemish education
+CLB,"Centrum voor Leerlingenbegeleiding: independent pupil guidance centre that supports pupils, parents and schools.",Flemish education
+Leersteuncentrum,Learning support centre that supports schools with pupils who have specific educational needs.,Flemish education
+"Pupil tracking system (LVS, leerlingvolgsysteem)",System in which the school records the progress and care of each pupil.,Flemish education
+Parent communication app,App a school uses as official channel between parents and school.,Reference definition (this map)
+Schoolraad,"Participation body of parents, staff and the local community with a formal say in school policy; compulsory in every school under the participation decree.",Flemish education
+Ouderraad / oudervereniging,Parent council that represents parents; compulsory when at least 10% of the parents ask for it. A parent association (oudervereniging) is the informal body that helps organise events and activities.,Flemish education
+Leerlingenraad,Pupil council that gives pupils a voice in school life; compulsory when at least 10% of the pupils aged 11 to 13 ask for it.,Flemish education
+Pedagogische raad,"Participation body of the teaching staff, consulted on pedagogical matters.",Flemish education
+LOP Brussel,Lokaal Overlegplatform Brussel Basisonderwijs: platform of all Dutch-language schools in Brussels and social organisations that runs the central registration procedure (inschrijveninbrussel.be).,LOP Brussel
+VGC,"Vlaamse Gemeenschapscommissie: the Flemish Community body in the Brussels-Capital Region; funds and supports Dutch-language education, childcare and the N-network in Brussels.",VGC
+Onderwijscentrum Brussel (OCB),"VGC entity that supports school teams in Dutch-language education in Brussels: Dutch language teaching, multilingualism, parent involvement, Brede School.",VGC
+Brede School,Network of a school with neighbourhood partners around the development of children; in Brussels supported by the VGC.,VGC
+Out-of-school care provider (formerly IBO),"Provider of care outside school hours outside the school, recognised under the Flemish BOA decree (buitenschoolse opvang en activiteiten); in Brussels the VGC acts as local authority for Dutch-language provision. On 1 September 2026 the BOA transition ends: the Flemish quality label and the Opgroeien subsidies to former IBOs stop, and the VGC recognises and subsidises the Brussels offer.",VGC; Opgroeien
+N-network,"The network of Dutch-language schools, nurseries, libraries and organisations in Brussels, recognisable by the letter N.",VGC
+Business service,"Something of value the school offers to a family or a third party, which they can ask for and receive; delivered by one or more capabilities.",Reference definition (this map)
+Service proposition,A group of business services offered as a whole by an operating unit or a partner.,Reference definition (this map)
+Maximum invoice (maximumfactuur),"Two ceilings on what a school may charge parents. Sharp: per school year, for materials, services and activities not strictly needed for the attainment targets (day trips, theatre, sport, swimming outside the free year); separate amounts for nursery and primary. Less sharp: one amount for the whole of primary, for multi-day trips; multi-day trips in the nursery classes are free. Materials needed for the attainment targets are free.",Flemish education
+Operating grant (werkingsmiddelen),"Yearly Flemish grant for the running costs of the school, based on pupil numbers and pupil characteristics (SES); verified and paid through AGODI.",Flemish education
+Staffing allocation (lestijdenpakket),"Teaching hours the Flemish Community allocates to a school per school year, based on pupil numbers and pupil characteristics (SES); calculated by AGODI.",Flemish education
+Opgroeien,Flemish agency that licenses childcare for babies and toddlers; in Brussels competent for Dutch-language childcare.,Opgroeien
+AGION,"Agentschap voor Infrastructuur in het Onderwijs: Flemish agency that subsidises and finances the purchase, construction and modernisation of school buildings.",Flemish education
+AGODI,"Agentschap voor Onderwijsdiensten: Flemish agency that administers and pays school staff, verifies pupil numbers and pays the operating grant.",Flemish education
+GO!,"Onderwijs van de Vlaamse Gemeenschap: the public education network of the Flemish Community, organised in school groups (scholengroepen).",Flemish education
+School community (scholengemeenschap),"Formal cooperation of several schools, possibly of different school boards, for staffing and support matters.",Flemish education
+Pupil count date (teldatum),Reference date on which the pupil numbers that drive staffing and funding are counted (usually 1 February of the previous school year).,Flemish education
+Inspection (doorlichting),Periodic quality audit of a school by the Flemish education inspectorate against the reference framework for educational quality.,Flemish education
+Reference framework for educational quality (referentiekader onderwijskwaliteit),Flemish framework that states what quality education means; used by schools for internal quality assurance and by the inspectorate.,Flemish education
+Flemish tests (Vlaamse toetsen),"Standardised Flemish tests in Dutch and mathematics, in the fourth primary year since 2024 and in the sixth from 2026.",Flemish education
+Certificate of primary education (getuigschrift basisonderwijs),Certificate awarded by the class council at the end of primary to pupils who reach the attainment targets sufficiently.,Flemish education
+Class council (klassenraad),"The director and the teachers of a pupil, who decide on the certificate of primary education and on year-group transitions.",Flemish education
+Engagement declaration (engagementsverklaring),"Part of the school regulations in which school and parents commit to parent contacts, attendance, individual support and Dutch as the school language.",Flemish education
+Language policy (taalbeleid),The school's approach to Dutch as the language of instruction and to the home languages of its pupils.,Flemish education
+Huis van het Kind,"Local network of family support services for parents and children, in Brussels organised with the VGC.",Opgroeien
+Confidential counsellor (vertrouwenspersoon),"Staff member parents, pupils and colleagues can turn to in confidence about wellbeing and harassment.",Flemish education
+Compulsory schooling (leerplicht),Obligation for every child from age 5 to attend school or home education; schools register attendance and report problematic absences.,Flemish education
+Nursery (kinderdagverblijf),"Childcare for babies and toddlers from a few months to about 3 years, licensed by Opgroeien.",Opgroeien
+SES characteristics,"Pupil characteristics (home language, mother's education, school allowance, neighbourhood) that weight the Flemish staffing allocation and operating grant.",Flemish education
+Prevention adviser (preventieadviseur),"Person responsible for wellbeing at work and safety of the premises, internal or through an external service.",Flemish education
